@@ -1,0 +1,3 @@
+pandas
+matplotlib
+openpyxl  # prepare_data.py 에서만 사용
